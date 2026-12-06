@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/hp/OneDrive/Desktop/java-script",
-      "program": "c:/Users/hp/OneDrive/Desktop/java-script/build/Debug/outDebug",
+      "cwd": "c:/Users/hp/OneDrive/Desktop/java_script",
+      "program": "c:/Users/hp/OneDrive/Desktop/java_script/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
