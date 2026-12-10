@@ -22,7 +22,6 @@ console.log("Cloned Car 2:", car3);
 // Modify cloned objects
 car2.color = "Red";
 car3.model = "X5";
-
 console.log("After modification:");
 
 console.log("Car 1:", car1);
