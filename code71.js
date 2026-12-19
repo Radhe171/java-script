@@ -17,6 +17,5 @@ let element=document.getElementById('click')
 function changetext() {
   element.textContent = 'Clicked!';
 }
-
 element.addEventListener('click', changetext);
-element.removeEventListener('click', changetext);  
+element.removeEventListener('click', changetext);
