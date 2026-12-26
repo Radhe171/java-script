@@ -1,9 +1,18 @@
- const boxes = document.querySelectorAll('.box');
+function growBoxes(selector = '.box', amount = 10) {
+  const boxes = document.querySelectorAll(selector);
 
-    // All reads first
-    const widths = [...boxes].map(box => box.offsetWidth);
+  // Read phase: computed width follows each element's box-sizing
+  const updates = Array.from(boxes, box => ({
+    box,
+    width: parseFloat(getComputedStyle(box).width),
+  }));
 
-    // Then all writes
-    boxes.forEach((box, i) => {
-      box.style.width = widths[i] + 10 + 'px';
-    });
+  // Write phase
+  for (const { box, width } of updates) {
+    if (Number.isFinite(width)) {
+      box.style.width = `${width + amount}px`;
+    }
+  }
+}
+
+growBoxes();
