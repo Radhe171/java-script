@@ -7,6 +7,7 @@ console.log(arr2)
  console.log('popped value is ',a)
 console.log('popped array',arr2)
 
+
  //push method
 arr2.push(17)   
 console.log('pushed array',arr2) 
