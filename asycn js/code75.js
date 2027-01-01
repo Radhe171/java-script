@@ -6,7 +6,6 @@ let promise1= new Promise((resolve,reject) => {
     else{
         reject(" not eligeble");
     }
-
 })
 promise1.then((message)=>{
     console.log("ho gya bhai sahab "+message);
