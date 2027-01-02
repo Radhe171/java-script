@@ -1,10 +1,3 @@
-// async function somthing() {
-//     let response= await fetch('https://jsonplaceholder.typicode.com/posts/1')
-//     let data =await response.json();
-//     console.log(response);  
-// }
-
-// somthing();
 
  
 async function something() {
